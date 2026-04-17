@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mon premier site hébergé sur PythonAnywhere</h1>
+    </header>
+    <main>
+        <p>Bienvenue ! Ceci est une page HTML de test.</p>
+        <a href="https://www.pythonanywhere.com" class="btn">Visiter PythonAnywhere</a>
+    </main>
+    <footer>
+        <p>&copy; 2026 - Créé par BENNIS views.py --> home.html</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<body>
+{% if user.is_authenticated %}
+<nav>
+  <a href="/article">Articles</a> |
+  <a href="/entree">Entrées</a> |
+  <a href="/sortie">Sorties</a> |
+  <a href="/stock">Stock</a> |
+  <b>{{ user.username }}</b>
+  <a href="/logout">Déconnexion</a>
+</nav>
+<hr>
+{% endif %}
+
+{% block content %}
+{% endblock content %}
+</body>
+</html>
+
+

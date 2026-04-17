@@ -1,0 +1,18 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<h1>je suis home</h1>
+{% with var1="hello world" var2=20 %}
+{% if 9 > 5 %}
+<h1>{{var1}}</h1>
+<h2>{{var2}}</h2>
+<h2>condition is right</h2>
+{%else %}
+<h2> condition is false</h2>
+{% endif %}
+
+
+{% endwith%}
+
+{% endblock content %}
